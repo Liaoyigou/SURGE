@@ -80,9 +80,6 @@ USER-AGENT,passd*
 USER-AGENT,Music*
 USER-AGENT,AppleNews*
 USER-AGENT,com.apple.news*
-USER-AGENT,com.apple.trustd*
-USER-AGENT,AppleTV*
-USER-AGENT,com.apple.tv*
 PROCESS-NAME,/System/Library/PrivateFrameworks/Lookup.framework/Versions/A/XPCServices/LookupViewService.xpc/Contents/MacOS/LookupViewService
 PROCESS-NAME,storedownloadd
 PROCESS-NAME,com.apple.geod
@@ -97,7 +94,6 @@ DOMAIN-SUFFIX,cdnst.net
 DOMAIN-SUFFIX,cellmaps.com
 DOMAIN-SUFFIX,ekahau.cloud
 DOMAIN-SUFFIX,ekahau.com
-DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,ookla.com
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,pingtest.net
