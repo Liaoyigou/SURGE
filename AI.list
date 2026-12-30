@@ -1,6 +1,4 @@
 # OpenAI
-DOMAIN,cdn.auth0.com
-DOMAIN,o33249.ingest.sentry.io
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,identrust.com
@@ -8,7 +6,6 @@ DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chat.openai.com.cdn.cloudflare.net
@@ -17,7 +14,6 @@ DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
 DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 
-DOMAIN,browser-intake-datadoghq.com
 DOMAIN,static.cloudflareinsights.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,api.statsig.com
@@ -50,12 +46,10 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic.com.cdn.cloudflare.net
 
 # 认证 / 内容
-DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic-com.ghost.io
 
 # 监控和遥测
 DOMAIN-SUFFIX,statsigapi.net
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sift
 
@@ -71,10 +65,6 @@ IP-ASN,399358,no-resolve
 # ChatGPT
 AND, ((DOMAIN-KEYWORD, chatgpt-async-webps-prod-eastus-), (DOMAIN-SUFFIX, webpubsub.azure.com))
 AND, ((DOMAIN-KEYWORD, openaicom-api-), (DOMAIN-SUFFIX, azurefd.net))
-DOMAIN, chat.openai.com.cdn.cloudflare.net
-DOMAIN, openaiapi-site.azureedge.net
-DOMAIN, openaicom.imgix.net
-DOMAIN, openaicomproductionae4b.blob.core.windows.net
 DOMAIN, production-openaicom-storage.azureedge.net
 
 # Copilot
@@ -94,9 +84,6 @@ DOMAIN, aistudio.google.com
 DOMAIN, alkalimakersuite-pa.clients6.google.com
 DOMAIN, makersuite.google.com
 
-# Claude
-IP-CIDR, 160.79.104.0/23, no-resolve
-IP-CIDR6, 2607:6bc0::/48, no-resolve
 
 # JetBrains AI
 DOMAIN-SUFFIX, grazie.ai
@@ -110,12 +97,9 @@ DOMAIN-SUFFIX, meta.ai
 DOMAIN-SUFFIX, perplexity.ai
 
 # Mistral AI
-DOMAIN, chat.mistral.ai
-DOMAIN, console.mistral.ai
 DOMAIN-SUFFIX, mistral.ai
 
 # ===== 海外 AI / 建议代理 =====
-DOMAIN,chatgpt.com
 
 
 DOMAIN,accounts.google.com
@@ -154,7 +138,6 @@ DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,muscdn.com
-DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,tik-tokapi.com
 DOMAIN-SUFFIX,tiktok.com
@@ -170,3 +153,119 @@ DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,tiktok
 PROCESS-NAME,com.zhiliaoapp.musically
+# Overseas AI additions (2026-12-30)
+# Reference: github.com/shjiu911/surge-ai-lists, AI-Overseas-Others.list (2026-11-18)
+DOMAIN-SUFFIX,aider.chat
+DOMAIN-SUFFIX,augmentcode.com
+DOMAIN-SUFFIX,bfl.ai
+DOMAIN-SUFFIX,blackbox.ai
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,cerebras.net
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,chatbase.co
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,cline.bot
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,codeiumdata.com
+DOMAIN-SUFFIX,coderabbit.ai
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,continue.dev
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,deepgram.com
+DOMAIN-SUFFIX,deepinfra.com
+DOMAIN-SUFFIX,descript.com
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,dreamstudio.ai
+DOMAIN-SUFFIX,duck.ai
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,elevenlabsusercontent.com
+DOMAIN-SUFFIX,firefly.adobe.com
+DOMAIN-SUFFIX,firefly.adobe.io
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,huggingface.com
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,modal.com
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,otter.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,phind.com
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,runway.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,sambanova.ai
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,synthesia.io
+DOMAIN-SUFFIX,tabnine.com
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,windsurf.ai
+DOMAIN-SUFFIX,windsurf.build
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,you.com
+DOMAIN,codewhisperer.us-east-1.amazonaws.com
+DOMAIN,ai.developer.meta.com
+DOMAIN,llama.developer.meta.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN-SUFFIX,ai.cloudflare.com
+DOMAIN-SUFFIX,andisearch.com
+DOMAIN-SUFFIX,assemblyai.com
+DOMAIN-SUFFIX,chutes.ai
+DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,commandcode.ai
+DOMAIN-SUFFIX,devv.ai
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,eigent.ai
+DOMAIN-SUFFIX,gamma.app
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,githubcopilot.app
+DOMAIN-SUFFIX,glean.com
+DOMAIN-SUFFIX,grammarly.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,h2o.ai
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,hume.ai
+DOMAIN-SUFFIX,inflection.ai
+DOMAIN-SUFFIX,kilo.ai
+DOMAIN-SUFFIX,kilo.codes
+DOMAIN-SUFFIX,lambdalabs.com
+DOMAIN-SUFFIX,langchain.com
+DOMAIN-SUFFIX,lmsys.org
+DOMAIN-SUFFIX,mistral.com
+DOMAIN-SUFFIX,novita.ai
+DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,poecdn.net
+DOMAIN-SUFFIX,portkey.ai
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,replit.dev
+DOMAIN-SUFFIX,roocode.com
+DOMAIN-SUFFIX,runpod.io
+DOMAIN-SUFFIX,zed.dev
