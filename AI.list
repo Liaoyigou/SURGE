@@ -1,6 +1,4 @@
 # OpenAI
-DOMAIN,cdn.auth0.com
-DOMAIN,o33249.ingest.sentry.io
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,identrust.com
@@ -8,7 +6,6 @@ DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chat.openai.com.cdn.cloudflare.net
@@ -17,7 +14,6 @@ DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
 DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 
-DOMAIN,browser-intake-datadoghq.com
 DOMAIN,static.cloudflareinsights.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,api.statsig.com
@@ -50,12 +46,10 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic.com.cdn.cloudflare.net
 
 # 认证 / 内容
-DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic-com.ghost.io
 
 # 监控和遥测
 DOMAIN-SUFFIX,statsigapi.net
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sift
 
@@ -71,10 +65,6 @@ IP-ASN,399358,no-resolve
 # ChatGPT
 AND, ((DOMAIN-KEYWORD, chatgpt-async-webps-prod-eastus-), (DOMAIN-SUFFIX, webpubsub.azure.com))
 AND, ((DOMAIN-KEYWORD, openaicom-api-), (DOMAIN-SUFFIX, azurefd.net))
-DOMAIN, chat.openai.com.cdn.cloudflare.net
-DOMAIN, openaiapi-site.azureedge.net
-DOMAIN, openaicom.imgix.net
-DOMAIN, openaicomproductionae4b.blob.core.windows.net
 DOMAIN, production-openaicom-storage.azureedge.net
 
 # Copilot
@@ -94,9 +84,6 @@ DOMAIN, aistudio.google.com
 DOMAIN, alkalimakersuite-pa.clients6.google.com
 DOMAIN, makersuite.google.com
 
-# Claude
-IP-CIDR, 160.79.104.0/23, no-resolve
-IP-CIDR6, 2607:6bc0::/48, no-resolve
 
 # JetBrains AI
 DOMAIN-SUFFIX, grazie.ai
@@ -110,12 +97,9 @@ DOMAIN-SUFFIX, meta.ai
 DOMAIN-SUFFIX, perplexity.ai
 
 # Mistral AI
-DOMAIN, chat.mistral.ai
-DOMAIN, console.mistral.ai
 DOMAIN-SUFFIX, mistral.ai
 
 # ===== 海外 AI / 建议代理 =====
-DOMAIN,chatgpt.com
 
 
 DOMAIN,accounts.google.com
@@ -154,7 +138,6 @@ DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,muscdn.com
-DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,tik-tokapi.com
 DOMAIN-SUFFIX,tiktok.com
